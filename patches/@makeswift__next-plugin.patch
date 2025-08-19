@@ -1,8 +1,8 @@
 diff --git a/index.js b/index.js
-index 8410a239ed0d6ce2ee5145098d224626190dbb1a..cdda9d44852d69274e3bf8f02266a21948aa43a2 100644
+index 8410a239ed0d6ce2ee5145098d224626190dbb1a..51bde55f1711a61c17e6690a94ccfb013578291e 100644
 --- a/index.js
 +++ b/index.js
-@@ -55,7 +55,7 @@ module.exports =
+@@ -55,11 +55,10 @@ module.exports =
                  {
                    type: 'query',
                    key: 'x-makeswift-preview-token',
@@ -11,3 +11,7 @@ index 8410a239ed0d6ce2ee5145098d224626190dbb1a..cdda9d44852d69274e3bf8f02266a219
                  },
                ],
                destination: '/api/makeswift/redirect-preview',
+-              locale: false,
+             },
+             {
+               source: '/:path(.*)',
