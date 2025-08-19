@@ -1,14 +1,7 @@
 packages:
   - core
   - packages/*
-publicHoistPattern:
-  - '@bigcommerce/eslint-*'
-  - '@bigcommerce/eslint-*'
-  - '@next/eslint-*'
-  - '@stylistic/eslint-*'
-  - '@typescript-eslint/*'
-  - 'eslint-config-*'
-  - 'eslint-plugin-*'
+
 onlyBuiltDependencies:
   - '@parcel/watcher'
   - '@swc/core'
@@ -17,3 +10,16 @@ onlyBuiltDependencies:
   - msw
   - puppeteer
   - sharp
+
+patchedDependencies:
+  '@makeswift/next-plugin': patches/@makeswift__next-plugin.patch
+  '@makeswift/runtime': patches/@makeswift__runtime.patch
+
+publicHoistPattern:
+  - '@bigcommerce/eslint-*'
+  - '@bigcommerce/eslint-*'
+  - '@next/eslint-*'
+  - '@stylistic/eslint-*'
+  - '@typescript-eslint/*'
+  - eslint-config-*
+  - eslint-plugin-*

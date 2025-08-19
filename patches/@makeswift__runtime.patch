@@ -1,0 +1,24 @@
+diff --git a/dist/cjs/next/api-handler/handlers/app-router-redirect-preview.js b/dist/cjs/next/api-handler/handlers/app-router-redirect-preview.js
+index c35f64cd84ea2b3c51e69509b8c6ac26d0e838b7..d0e7103df2c55961e806ed3fb10c1160fad8db23 100644
+--- a/dist/cjs/next/api-handler/handlers/app-router-redirect-preview.js
++++ b/dist/cjs/next/api-handler/handlers/app-router-redirect-preview.js
+@@ -58,6 +58,7 @@ async function appRouterRedirectPreviewHandler(request, _context, client) {
+   ];
+   const redirectProtocol = originalRequestProtocol(request) ?? request.nextUrl.protocol.replace(":", "");
+   const redirectHost = request.headers.get("x-forwarded-host") ?? request.headers.get("host") ?? request.nextUrl.host;
++  console.log({ nextUrl: request.nextUrl })
+   const redirectUrl = new URL(
+     `${redirectProtocol}://${redirectHost}${request.nextUrl.pathname}${request.nextUrl.search}`
+   );
+diff --git a/dist/esm/next/api-handler/handlers/app-router-redirect-preview.js b/dist/esm/next/api-handler/handlers/app-router-redirect-preview.js
+index d8483bd9c4ddaa9986022290e66bde324ccccd96..b53ff2e0b82ff70931d4efe4e2b13a7c68083493 100644
+--- a/dist/esm/next/api-handler/handlers/app-router-redirect-preview.js
++++ b/dist/esm/next/api-handler/handlers/app-router-redirect-preview.js
+@@ -37,6 +37,7 @@ async function appRouterRedirectPreviewHandler(request, _context, client) {
+   ];
+   const redirectProtocol = originalRequestProtocol(request) ?? request.nextUrl.protocol.replace(":", "");
+   const redirectHost = request.headers.get("x-forwarded-host") ?? request.headers.get("host") ?? request.nextUrl.host;
++  console.log({ nextUrl: request.nextUrl })
+   const redirectUrl = new URL(
+     `${redirectProtocol}://${redirectHost}${request.nextUrl.pathname}${request.nextUrl.search}`
+   );
